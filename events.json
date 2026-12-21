@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "scraped_at": "2026-12-19T23:08:27Z",
-  "count": 286,
+  "scraped_at": "2026-12-21T23:00:03Z",
+  "count": 288,
   "events": [
     {
       "id": "c02e1244ebdb83ac",
@@ -251,33 +251,6 @@
       ]
     },
     {
-      "id": "644a5dcfcc7c3c08",
-      "title": "강동50플러스센터] 12월 교육프로그램 수강생 모집",
-      "district": "강동구",
-      "district_id": "gangdong",
-      "institution": "강동구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-11-19",
-      "event_end": null,
-      "reservation_start": "2026-11-26",
-      "reservation_end": null,
-      "reservation_type": "신청",
-      "reservation_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158392?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-      "source_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158392?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-      "source_name": "강동구 구정소식",
-      "summary": "강동소식 상세보기 - 게시글 주소 QR코드 ,작성부서 ,전화번호 ,작성일 ,조회수 ,첨부파일 ,제목 ,본문 게시글 주소 QR코드 게시글 주소 : https://www.gangdong.go.kr/web/newportal/bbs/b_068/158392…",
-      "audience": "40~64세 중장년층, 강동구민 우선 승인",
-      "fee": "",
-      "location": "",
-      "published_at": "2026-11-19",
-      "first_come": false,
-      "tags": [
-        "신청",
-        "온라인신청"
-      ]
-    },
-    {
       "id": "59e6f8b7cf75b544",
       "title": "열린행정>알림마당>행사/모집 - 2026년 영구임대주택 예비입주자 모집 공고",
       "district": "도봉구",
@@ -357,6 +330,33 @@
       ]
     },
     {
+      "id": "def49e50fb85b242",
+      "title": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집",
+      "district": "노원구",
+      "district_id": "nowon",
+      "institution": "노원구",
+      "category": "childcare",
+      "category_label": "육아",
+      "event_start": "2027-12-01",
+      "event_end": "2027-12-15",
+      "reservation_start": "2026-12-01",
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206141440391",
+      "source_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261206141440391",
+      "source_name": "노원구 구정소식",
+      "summary": "2027년 소상공인 민간아이돌봄서비스 이용가구 1차 모집 게시물 상세 정보를 제공하는 표이며 부서/팀, 전화번호, 등록일, 조회수, 첨부파일 정보 제공 부서/팀 보육가족과 출생지원팀 전화번호 02-2116-3741 등록일 2026-12-06 조회수…",
+      "audience": "이 아님",
+      "fee": "의 1/3수준, 심야돌봄 이용 시 시간당 2천원 수준",
+      "location": "",
+      "published_at": "2026-12-06",
+      "first_come": false,
+      "tags": [
+        "신청",
+        "온라인신청"
+      ]
+    },
+    {
       "id": "b98c96e4b747bab8",
       "title": "2027년 상반기 청년 행정체험단 모집 안내",
       "district": "강동구",
@@ -381,6 +381,32 @@
       "tags": [
         "추첨",
         "온라인신청"
+      ]
+    },
+    {
+      "id": "d1743843f5a0cc09",
+      "title": "마곡 이음스테이(도전숙) 입주자 추가 모집",
+      "district": "강서구",
+      "district_id": "gangseo",
+      "institution": "강서구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2026-12-07",
+      "event_end": null,
+      "reservation_start": "2026-12-07",
+      "reservation_end": "2026-12-18",
+      "reservation_type": "신청",
+      "reservation_url": "https://www.gangseo.seoul.kr/gs040101/326369?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source_url": "https://www.gangseo.seoul.kr/gs040101/326369?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source_name": "강서구 구정소식",
+      "summary": "마곡 이음스테이 ( 도전숙 ) 입주자 추가 모집 > ○ 소재지 : 서울특별시 강서구 마곡동로 8 길 33( 마곡동 , 양천향교역 도보 5 분 거리 ) ○ 공급규모 및 임대조건 공급유형 공급호수 임대료 비고 보증금 ( 천원 ) 월세 ( 원 ) 21 ㎡…",
+      "audience": "",
+      "fee": "",
+      "location": "",
+      "published_at": "2026-12-03",
+      "first_come": false,
+      "tags": [
+        "신청"
       ]
     },
     {
@@ -452,7 +478,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272260&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272260&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "시흥1동 자치회관 프로그램 강사모집 재공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 시흥1동 자치회관 프로그램 강사모집 재공고 조회수 378 담당부서 시흥1동 연락처 02-2104-5643 작성일 2026.12.15…",
+      "summary": "시흥1동 자치회관 프로그램 강사모집 재공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 시흥1동 자치회관 프로그램 강사모집 재공고 조회수 456 담당부서 시흥1동 연락처 02-2104-5643 작성일 2026.12.15…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -490,6 +516,32 @@
       ]
     },
     {
+      "id": "392c8b87e31b132f",
+      "title": "고덕비즈밸리 입주기업 인후 내 창업지원공간 입주기업 모집 안내",
+      "district": "강동구",
+      "district_id": "gangdong",
+      "institution": "강동구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2026-01-01",
+      "event_end": "2007-06-16",
+      "reservation_start": "2026-12-18",
+      "reservation_end": "2026-12-27",
+      "reservation_type": "신청",
+      "reservation_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158817?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+      "source_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158817?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+      "source_name": "강동구 구정소식",
+      "summary": "강동소식 상세보기 - 게시글 주소 QR코드 ,작성부서 ,전화번호 ,작성일 ,조회수 ,첨부파일 ,제목 ,본문 게시글 주소 QR코드 게시글 주소 : https://www.gangdong.go.kr/web/newportal/bbs/b_068/158817…",
+      "audience": "",
+      "fee": "",
+      "location": "",
+      "published_at": "2026-12-21",
+      "first_come": false,
+      "tags": [
+        "신청"
+      ]
+    },
+    {
       "id": "396b1c535e0627ff",
       "title": "제6기 금천구 고령친화도시 모니터단 모집",
       "district": "금천구",
@@ -505,7 +557,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272272&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272272&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "제6기 금천구 고령친화도시 모니터단 모집 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 제6기 금천구 고령친화도시 모니터단 모집 조회수 654 담당부서 어르신장애인과 연락처 02-2627-1385 작성일 2026.12.1…",
+      "summary": "제6기 금천구 고령친화도시 모니터단 모집 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 제6기 금천구 고령친화도시 모니터단 모집 조회수 947 담당부서 어르신장애인과 연락처 02-2627-1385 작성일 2026.12.1…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -566,6 +618,33 @@
       "first_come": false,
       "tags": [
         "신청"
+      ]
+    },
+    {
+      "id": "7d2b0817af6dfa64",
+      "title": "강동50플러스센터] 27년 1월 교육프로그램 수강생 모집",
+      "district": "강동구",
+      "district_id": "gangdong",
+      "institution": "강동구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2026-12-21",
+      "event_end": null,
+      "reservation_start": "2026-12-28",
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158818?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+      "source_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158818?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
+      "source_name": "강동구 구정소식",
+      "summary": "강동소식 상세보기 - 게시글 주소 QR코드 ,작성부서 ,전화번호 ,작성일 ,조회수 ,첨부파일 ,제목 ,본문 게시글 주소 QR코드 게시글 주소 : https://www.gangdong.go.kr/web/newportal/bbs/b_068/158818…",
+      "audience": "40~64세 중장년층, 강동구민 우선 승인",
+      "fee": "",
+      "location": "",
+      "published_at": "2026-12-21",
+      "first_come": false,
+      "tags": [
+        "신청",
+        "온라인신청"
       ]
     },
     {
@@ -676,34 +755,6 @@
       ]
     },
     {
-      "id": "d05e762b58f3540a",
-      "title": "2026학년도 겨울방학 서경대학교와 함께하는 뮤지컬 영어캠프 수강생 모집 [12.18.(금) 10:00 ~ 선착순 접수",
-      "district": "성북구",
-      "district_id": "seongbuk",
-      "institution": "성북구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-01-04",
-      "event_end": "2026-01-09",
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "선착순",
-      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586412&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586412&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_name": "성북구 구정소식",
-      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 2026학년도 겨울방학 서경대학교와 함께하는 뮤지컬 영어캠프 수강생 모집 [12.18.(금) 10…",
-      "audience": "관내 초등학생 1~3학년 33명, 4~6학년 16명/ 총 49명 (2026년 기준)",
-      "fee": "130,000원 ( ※ 저소득 무료)",
-      "location": "서경대학교",
-      "published_at": "2026-12-17",
-      "first_come": true,
-      "tags": [
-        "선착순",
-        "무료",
-        "온라인신청"
-      ]
-    },
-    {
       "id": "113341fbb9eb721e",
       "title": "옴부즈만 민원 신청(목록) < 민원신청/상담 < 종합민원 < 포털사이트",
       "district": "광진구",
@@ -773,7 +824,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10751001&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10751001&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "172 2026년 5월호 동작구소식 PDF 홍보담당관 2026-05-01 563",
+      "summary": "172 2026년 5월호 동작구소식 PDF 홍보담당관 2026-05-01 567",
       "audience": "",
       "fee": "",
       "location": "",
@@ -824,7 +875,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10752314&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10752314&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "173 2026년 6월호 동작구소식 PDF 홍보담당관 2026-06-01 525",
+      "summary": "173 2026년 6월호 동작구소식 PDF 홍보담당관 2026-06-01 529",
       "audience": "",
       "fee": "",
       "location": "",
@@ -848,7 +899,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10755606&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10755606&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "174 2026년 7월호 동작구소식 PDF 홍보담당관 2026-07-01 526",
+      "summary": "174 2026년 7월호 동작구소식 PDF 홍보담당관 2026-07-01 530",
       "audience": "",
       "fee": "",
       "location": "",
@@ -872,7 +923,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10756537&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10756537&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "175 2026년 8월호 동작구소식 PDF 홍보담당관 2026-08-03 394",
+      "summary": "175 2026년 8월호 동작구소식 PDF 홍보담당관 2026-08-03 398",
       "audience": "",
       "fee": "",
       "location": "",
@@ -948,7 +999,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10756929&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10756929&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "176 2026년 9월호 동작구소식 PDF 홍보담당관 2026-09-01 470",
+      "summary": "176 2026년 9월호 동작구소식 PDF 홍보담당관 2026-09-01 474",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1077,7 +1128,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10757402&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10757402&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "177 2026년 10월호 동작구소식 PDF 홍보담당관 2026-10-01 406",
+      "summary": "177 2026년 10월호 동작구소식 PDF 홍보담당관 2026-10-01 410",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1127,7 +1178,7 @@
       "reservation_url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=59&bcIdx=412005",
       "source_url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=59&bcIdx=412005",
       "source_name": "서초구 구정소식",
-      "summary": "행사안내 상세정보 보기 글제목 낭만적인 가을밤🍁, 해설을 곁들인 클래식 공연🎼 - 반포3동 가을음악회 개최 담당부서 반포3동 담당자이름 반포3동 담당자연락처 0221557656 등록일 2026.10.21 조회수 2640 글내용 ※방문시 가급적 대중교…",
+      "summary": "행사안내 상세정보 보기 글제목 낭만적인 가을밤🍁, 해설을 곁들인 클래식 공연🎼 - 반포3동 가을음악회 개최 담당부서 반포3동 담당자이름 반포3동 담당자연락처 0221557656 등록일 2026.10.21 조회수 2714 글내용 ※방문시 가급적 대중교…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1151,7 +1202,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10757882&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10757882&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "178 2026년 11월호 동작구소식 PDF 홍보담당관 2026-11-02 413",
+      "summary": "178 2026년 11월호 동작구소식 PDF 홍보담당관 2026-11-02 420",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1227,7 +1278,7 @@
       "reservation_url": "https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=771653&menuNo=200229&pageUnit=10&pageIndex=1",
       "source_url": "https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=771653&menuNo=200229&pageUnit=10&pageIndex=1",
       "source_name": "용산구 구정소식",
-      "summary": "행사/교육 HOME > 용산소개 > 구정소식 > 행사/교육 SNS 공유하기 레이어 열기 SNS 공유하기 레이어 닫기 프린트하기 12월 구민정보화교육 안내 담당부서 스마트정보과 전화번호 02-2199-6678 작성일 2026-11-11 조회수 322…",
+      "summary": "행사/교육 HOME > 용산소개 > 구정소식 > 행사/교육 SNS 공유하기 레이어 열기 SNS 공유하기 레이어 닫기 프린트하기 12월 구민정보화교육 안내 담당부서 스마트정보과 전화번호 02-2199-6678 작성일 2026-11-11 조회수 337…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1253,7 +1304,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272275&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272275&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "2026년도 하반기 독산3동 자치회관 프로그램 강사 만족도 조사 결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 2026년도 하반기 독산3동 자치회관 프로그램 강사 만족도 조사 결과 공고 조회수 220 담당부서…",
+      "summary": "2026년도 하반기 독산3동 자치회관 프로그램 강사 만족도 조사 결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 2026년도 하반기 독산3동 자치회관 프로그램 강사 만족도 조사 결과 공고 조회수 319 담당부서…",
       "audience": "자치회관 프로그램 12개",
       "fee": "",
       "location": "",
@@ -1329,7 +1380,7 @@
       "reservation_url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=59&bcIdx=412754",
       "source_url": "https://www.seocho.go.kr/site/seocho/ex/bbs/View.do?cbIdx=59&bcIdx=412754",
       "source_name": "서초구 구정소식",
-      "summary": "행사안내 상세정보 보기 글제목 [서리풀아트스튜디오_ON STUDIO] 무료 관람 신청하시고 보러오세요! (선착순) 담당부서 문화관광과 담당자이름 서초문화재단 담당자연락처 02-3471-9774 등록일 2026.11.19 조회수 2747 글내용 연습실…",
+      "summary": "행사안내 상세정보 보기 글제목 [서리풀아트스튜디오_ON STUDIO] 무료 관람 신청하시고 보러오세요! (선착순) 담당부서 문화관광과 담당자이름 서초문화재단 담당자연락처 02-3471-9774 등록일 2026.11.19 조회수 2943 글내용 연습실…",
       "audience": "",
       "fee": "",
       "location": "서리풀아트스튜디오 (남부순환로 2365, 예술의전당 제1지하보도)",
@@ -1338,34 +1389,6 @@
       "tags": [
         "선착순",
         "무료"
-      ]
-    },
-    {
-      "id": "661fbf9b788eb4ee",
-      "title": "서울AI디지털배움터] 이마트 명일점 생성형 AI 특강 수강생 모집 안내",
-      "district": "강동구",
-      "district_id": "gangdong",
-      "institution": "강동구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-11-19",
-      "event_end": null,
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "신청",
-      "reservation_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158395?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-      "source_url": "https://www.gangdong.go.kr/web/newportal/bbs/b_068/158395?cp=1&pageSize=20&sortOrder=BA_REGDATE&sortDirection=DESC&bcId=b_068&baCategory1=U0072&baNotice=false&baCommSelec=false&baOpenDay=true&baUse=true",
-      "source_name": "강동구 구정소식",
-      "summary": "강동소식 상세보기 - 게시글 주소 QR코드 ,작성부서 ,전화번호 ,작성일 ,조회수 ,첨부파일 ,제목 ,본문 게시글 주소 QR코드 게시글 주소 : https://www.gangdong.go.kr/web/newportal/bbs/b_068/158395…",
-      "audience": "",
-      "fee": "무료 (보증금 1,000원)",
-      "location": "",
-      "published_at": "2026-11-19",
-      "first_come": false,
-      "tags": [
-        "신청",
-        "무료",
-        "온라인신청"
       ]
     },
     {
@@ -1412,7 +1435,7 @@
       "reservation_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10758385&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_url": "https://www.dongjak.go.kr/portal/bbs/B0000771/view.do?nttId=10758385&pageUnitTemp=8&menuNo=200109&pageUnit=9&pageIndex=1",
       "source_name": "동작구 소식지",
-      "summary": "179 2026년 12월호 동작구소식 PDF 홍보담당관 2026-12-01 190",
+      "summary": "179 2026년 12월호 동작구소식 PDF 홍보담당관 2026-12-01 209",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1472,32 +1495,6 @@
       "tags": [
         "신청",
         "온라인신청"
-      ]
-    },
-    {
-      "id": "d1743843f5a0cc09",
-      "title": "마곡 이음스테이(도전숙) 입주자 추가 모집",
-      "district": "강서구",
-      "district_id": "gangseo",
-      "institution": "강서구",
-      "category": "jobs",
-      "category_label": "일자리",
-      "event_start": "2026-12-03",
-      "event_end": null,
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "신청",
-      "reservation_url": "https://www.gangseo.seoul.kr/gs040101/326369?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "source_url": "https://www.gangseo.seoul.kr/gs040101/326369?srchCtgry=&srchStdg=&fieldTy=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
-      "source_name": "강서구 구정소식",
-      "summary": "마곡 이음스테이(도전숙) 입주자 추가 모집 일자리정책과 2026-12-03 2749",
-      "audience": "",
-      "fee": "",
-      "location": "",
-      "published_at": "2026-12-03",
-      "first_come": false,
-      "tags": [
-        "신청"
       ]
     },
     {
@@ -1566,7 +1563,7 @@
       "event_end": null,
       "reservation_start": null,
       "reservation_end": null,
-      "reservation_type": "",
+      "reservation_type": "신청",
       "reservation_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261208170014581",
       "source_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261208170014581",
       "source_name": "노원구 구정소식",
@@ -1577,6 +1574,7 @@
       "published_at": "2026-12-08",
       "first_come": false,
       "tags": [
+        "신청",
         "온라인신청"
       ]
     },
@@ -1623,7 +1621,7 @@
       "source_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261210135048703",
       "source_name": "노원구 구정소식",
       "summary": "2027년도 수락산역 복합문화공간 갤러리 대관 신청 안내 게시물 상세 정보를 제공하는 표이며 부서/팀, 전화번호, 등록일, 조회수, 첨부파일 정보 제공 부서/팀 문화도시과 문화정책팀 전화번호 02-2116-7136 등록일 2026-12-10 조회수…",
-      "audience": "",
+      "audience": "성범죄 신고의무자 교육 안내(체육시설 대표자 및 종사자)",
       "fee": "",
       "location": "",
       "published_at": "2026-12-10",
@@ -1648,7 +1646,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272205&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272205&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "시흥1동 자치회관 프로그램 강사모집 선정결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 시흥1동 자치회관 프로그램 강사모집 선정결과 공고 조회수 414 담당부서 시흥1동 연락처 02-2104-5643 작성일 20…",
+      "summary": "시흥1동 자치회관 프로그램 강사모집 선정결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 시흥1동 자치회관 프로그램 강사모집 선정결과 공고 조회수 518 담당부서 시흥1동 연락처 02-2104-5643 작성일 20…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1753,7 +1751,7 @@
       "reservation_url": "https://www.gangseo.seoul.kr/gs040101/326717?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
       "source_url": "https://www.gangseo.seoul.kr/gs040101/326717?srchCtgry=&srchStdg=&curPage=&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
       "source_name": "강서구 구정소식",
-      "summary": "11599 2027년 1월 정보화교육 모집안내 홍보소통과 2026-12-15 735",
+      "summary": "11599 2027년 1월 정보화교육 모집안내 홍보소통과 2026-12-15 966",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1790,35 +1788,8 @@
       ]
     },
     {
-      "id": "e1abae135264f288",
-      "title": "2026년 대부(중개)업자 준법교육 동영상 시청 및 교재 안내",
-      "district": "성북구",
-      "district_id": "seongbuk",
-      "institution": "성북구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-12-17",
-      "event_end": null,
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "신청",
-      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586418&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586418&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_name": "성북구 구정소식",
-      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 2026년 대부(중개)업자 준법교육 동영상 시청 및 교재 안내 작성일 : 2026-12-17 --…",
-      "audience": "",
-      "fee": "",
-      "location": "",
-      "published_at": "2026-12-17",
-      "first_come": false,
-      "tags": [
-        "신청",
-        "온라인신청"
-      ]
-    },
-    {
-      "id": "00a671ba947a4a9e",
-      "title": "2027년 겨울 청년 행정체험단 (前대학생 아르바이트) 추첨결과 및 등록절차 안내 NEW",
+      "id": "f96ce79174b52819",
+      "title": "2027년 겨울 청년 행정체험단 (前대학생 아르바이트) 추첨결과 및 등록절차 안내",
       "district": "영등포구",
       "district_id": "yeongdeungpo",
       "institution": "영등포구",
@@ -1844,8 +1815,8 @@
       ]
     },
     {
-      "id": "7d4e3ff54fcae689",
-      "title": "다드림문화복합센터 중국어 성인반 모집] NEW",
+      "id": "01cc4cffe3f90768",
+      "title": "다드림문화복합센터 중국어 성인반 모집",
       "district": "영등포구",
       "district_id": "yeongdeungpo",
       "institution": "영등포구",
@@ -1885,7 +1856,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272274&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272274&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "독산3동 자치회관 프로그램 강사 선정결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 독산3동 자치회관 프로그램 강사 선정결과 공고 조회수 211 담당부서 독산3동 연락처 02-2104-5302 작성일 2026.1…",
+      "summary": "독산3동 자치회관 프로그램 강사 선정결과 공고 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 독산3동 자치회관 프로그램 강사 선정결과 공고 조회수 308 담당부서 독산3동 연락처 02-2104-5302 작성일 2026.1…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1893,32 +1864,6 @@
       "first_come": false,
       "tags": [
         "신청"
-      ]
-    },
-    {
-      "id": "f0207a56f782ef80",
-      "title": "성북시니어아카데미 노인교실 수강생 모집",
-      "district": "성북구",
-      "district_id": "seongbuk",
-      "institution": "성북구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-12-17",
-      "event_end": null,
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "선착순",
-      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586413&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586413&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
-      "source_name": "성북구 구정소식",
-      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 성북시니어아카데미 노인교실 수강생 모집 작성일 : 2026-12-17 --> 작성일 : 2026-…",
-      "audience": "",
-      "fee": "",
-      "location": "성북시니어아카데미 ( 성북구 오패산로 10 길 30, 두산위브아파트 맞은편 , 상록영광플라자 203 호 )",
-      "published_at": "2026-12-17",
-      "first_come": true,
-      "tags": [
-        "선착순"
       ]
     },
     {
@@ -1937,7 +1882,7 @@
       "reservation_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261217162840555",
       "source_url": "https://www.nowon.kr/www/user/bbs/BD_selectBbs.do?q_bbsCode=1001&q_bbscttSn=20261217162840555",
       "source_name": "노원구 구정소식",
-      "summary": "육아종합지원센터 1월 프로그램 안내 게시물 상세 정보를 제공하는 표이며 부서/팀, 전화번호, 등록일, 조회수, 첨부파일 정보 제공 부서/팀 보육가족과 보육행정팀 전화번호 02-2116-3719 등록일 2026-12-17 조회수 571 첨부파일 첨부파…",
+      "summary": "육아종합지원센터 1월 프로그램 안내 게시물 상세 정보를 제공하는 표이며 부서/팀, 전화번호, 등록일, 조회수, 첨부파일 정보 제공 부서/팀 보육가족과 보육행정팀 전화번호 02-2116-3719 등록일 2026-12-17 조회수 861 첨부파일 첨부파…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1946,8 +1891,8 @@
       "tags": []
     },
     {
-      "id": "aed07268aa1d29e9",
-      "title": "2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공) 새글",
+      "id": "4f7f7cdbf234b1b3",
+      "title": "2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공)",
       "district": "금천구",
       "district_id": "geumcheon",
       "institution": "금천구",
@@ -1961,7 +1906,7 @@
       "reservation_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272283&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_url": "https://www.geumcheon.go.kr/portal/selectBbsNttView.do?key=293&id=&bbsNo=4&nttNo=272283&searchCtgry=&searchCnd=all&searchKrwd=&pageIndex=1&integrDeptCode=&searchDeptCode=",
       "source_name": "금천구 구정소식",
-      "summary": "2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공) 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공) 조회수 1…",
+      "summary": "2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공) 상세보기 - 제목,조회수,담당부서,연락처,작성일,내용,파일 정보 제공 제목 2027 금천하모니축제 발전방안 수립을 위한 설문조사(참여시 추첨 커피쿠폰 제공) 조회수 5…",
       "audience": "",
       "fee": "",
       "location": "",
@@ -1999,33 +1944,6 @@
       ]
     },
     {
-      "id": "335209dd0260f961",
-      "title": "광진구청 교육",
-      "district": "광진구",
-      "district_id": "gwangjin",
-      "institution": "광진구",
-      "category": "youth",
-      "category_label": "청소년",
-      "event_start": "2026-12-18",
-      "event_end": null,
-      "reservation_start": null,
-      "reservation_end": null,
-      "reservation_type": "신청",
-      "reservation_url": "https://www.gwangjin.go.kr/edu/main/main.do",
-      "source_url": "https://www.gwangjin.go.kr/edu/main/main.do",
-      "source_name": "광진구 구정소식",
-      "summary": "본문내용 바로가기 주메뉴 바로가기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 광진 패밀리누리집 닫기 광진구청 메인 종합민원 참여소통 행정정보 분야별 정보 광진소개 열린구청장실 메인 김경호입니다 매니페스토 구청장24시 구민과의 소통 보건소 메인…",
-      "audience": "",
-      "fee": "",
-      "location": "",
-      "published_at": "2026-12-18",
-      "first_come": false,
-      "tags": [
-        "신청",
-        "온라인신청"
-      ]
-    },
-    {
       "id": "d3d503cf4fb68178",
       "title": "성북문화원] 성북문화예술네트워크 축제 개최 안내",
       "district": "성북구",
@@ -2050,6 +1968,33 @@
       "tags": [
         "신청",
         "무료"
+      ]
+    },
+    {
+      "id": "335209dd0260f961",
+      "title": "광진구청 교육",
+      "district": "광진구",
+      "district_id": "gwangjin",
+      "institution": "광진구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2026-12-20",
+      "event_end": null,
+      "reservation_start": null,
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.gwangjin.go.kr/edu/main/main.do",
+      "source_url": "https://www.gwangjin.go.kr/edu/main/main.do",
+      "source_name": "광진구 구정소식",
+      "summary": "본문내용 바로가기 주메뉴 바로가기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 광진 패밀리누리집 닫기 광진구청 메인 종합민원 참여소통 행정정보 분야별 정보 광진소개 열린구청장실 메인 김경호입니다 매니페스토 구청장24시 구민과의 소통 보건소 메인…",
+      "audience": "",
+      "fee": "",
+      "location": "",
+      "published_at": "2026-12-20",
+      "first_come": false,
+      "tags": [
+        "신청",
+        "온라인신청"
       ]
     },
     {
@@ -2107,6 +2052,60 @@
       ]
     },
     {
+      "id": "420c86efe8bf2150",
+      "title": "성북리앤업사이클플라자] 1월 생활가전 관리 교실 - 냉장고, 전기밥솥, 전자렌지 관리 방법(선착순)",
+      "district": "성북구",
+      "district_id": "seongbuk",
+      "institution": "성북구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2026-12-21",
+      "event_end": null,
+      "reservation_start": null,
+      "reservation_end": null,
+      "reservation_type": "선착순",
+      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586444&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586444&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_name": "성북구 구정소식",
+      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 [성북리앤업사이클플라자] 1월 생활가전 관리 교실 - 냉장고, 전기밥솥, 전자렌지 관리 방법(선착…",
+      "audience": "",
+      "fee": "",
+      "location": "●",
+      "published_at": "2026-12-21",
+      "first_come": true,
+      "tags": [
+        "선착순",
+        "온라인신청"
+      ]
+    },
+    {
+      "id": "449e95e095accff0",
+      "title": "은은빌딩 개방주차장 이용자 모집(야간)",
+      "district": "중구",
+      "district_id": "jung",
+      "institution": "중구",
+      "category": "family",
+      "category_label": "가족",
+      "event_start": "2026-12-21",
+      "event_end": null,
+      "reservation_start": null,
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498614206",
+      "source_url": "https://www.junggu.seoul.kr/content.do?cmsid=14231&mode=view&cid=1498614206",
+      "source_name": "중구 구정소식",
+      "summary": "본문 바로가기 이 누리집은 대한민국 공식 전자정부 누리집입니다. 중구청 보건소 중구의회 동주민센터 소공동 회현동 명동 필동 장충동 광희동 을지로동 신당동 다산동 약수동 청구동 신당5동 동화동 황학동 중림동 문화관광 중구교육지원센터 내편중구 중구뉴스…",
+      "audience": "에 맞는",
+      "fee": "지원",
+      "location": "",
+      "published_at": "2026-12-21",
+      "first_come": false,
+      "tags": [
+        "신청",
+        "온라인신청"
+      ]
+    },
+    {
       "id": "eda90323d8b85e73",
       "title": "성탄절 프로그램 「성북 작가 동화 읽기」",
       "district": "성북구",
@@ -2118,7 +2117,7 @@
       "event_end": "2026-12-27",
       "reservation_start": null,
       "reservation_end": null,
-      "reservation_type": "신청",
+      "reservation_type": "선착순",
       "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586440&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
       "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586440&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
       "source_name": "성북구 구정소식",
@@ -2127,9 +2126,9 @@
       "fee": "",
       "location": "성북근현대문학관 교육열람실",
       "published_at": "2026-12-19",
-      "first_come": false,
+      "first_come": true,
       "tags": [
-        "신청",
+        "선착순",
         "온라인신청"
       ]
     },
@@ -2187,6 +2186,34 @@
       ]
     },
     {
+      "id": "21256bf463e2dbea",
+      "title": "2026학년도 겨울방학 고려대학교와 함께하는 원어민 영어캠프 수강생 모집",
+      "district": "성북구",
+      "district_id": "seongbuk",
+      "institution": "성북구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2027-01-11",
+      "event_end": "2026-01-22",
+      "reservation_start": null,
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586451&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586451&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_name": "성북구 구정소식",
+      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 2026학년도 겨울방학 고려대학교와 함께하는 원어민 영어캠프 수강생 모집 작성일 : 2026-12…",
+      "audience": "6명",
+      "fee": "120,000원 ( ※사회적배려대상 무료)",
+      "location": "고려대학교 국제관",
+      "published_at": "2026-12-21",
+      "first_come": false,
+      "tags": [
+        "신청",
+        "무료",
+        "온라인신청"
+      ]
+    },
+    {
       "id": "4e16860461e00a45",
       "title": "한성대학교와 함께하는 중학 수학교과서 한번에 파헤치기(초등6~중등1) 수강생 모집[12.21.(월)10:00 ~ 선착순 접수",
       "district": "성북구",
@@ -2211,6 +2238,32 @@
       "tags": [
         "선착순",
         "온라인신청"
+      ]
+    },
+    {
+      "id": "bbcf1f4958dc2db8",
+      "title": "2027년 상반기 청년 행정체험단 근무지 배치 및 오리엔테이션 안내",
+      "district": "성북구",
+      "district_id": "seongbuk",
+      "institution": "성북구",
+      "category": "youth",
+      "category_label": "청소년",
+      "event_start": "2027-12-28",
+      "event_end": "2027-12-29",
+      "reservation_start": null,
+      "reservation_end": null,
+      "reservation_type": "신청",
+      "reservation_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586453&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_url": "https://www.sb.go.kr/www/selectBbsNttView.do?key=6350&bbsNo=41&nttNo=9586453&searchCtgry=&searchCnd=all&searchKrwd=&integrDeptCode=&startDate=&endDate=&pageIndex=1",
+      "source_name": "성북구 구정소식",
+      "summary": "구정소식_새소식 상세보기 - 통합예약포털 공지사항 사용, 제목, 주관부서, 등록일, 조회수, 전화번호, 첨부파일, 구분, 요약, 분야, 내용 정보 제공 2027년 상반기 청년 행정체험단 근무지 배치 및 오리엔테이션 안내 작성일 : 2026-12-21…",
+      "audience": "",
+      "fee": "",
+      "location": "",
+      "published_at": "2026-12-21",
+      "first_come": false,
+      "tags": [
+        "신청"
       ]
     },
     {
@@ -3887,7 +3940,7 @@
       "tags": []
     },
     {
-      "id": "54617823302148af",
+      "id": "0e8c9812dae361d4",
       "title": "노원구 소식지 노원구소식지",
       "district": "노원구",
       "district_id": "nowon",
@@ -3899,8 +3952,8 @@
       "reservation_start": null,
       "reservation_end": null,
       "reservation_type": "",
-      "reservation_url": "https://ebook.nowon.kr/home/list.php?dummy=1797722379&code=1110",
-      "source_url": "https://ebook.nowon.kr/home/list.php?dummy=1797722379&code=1110",
+      "reservation_url": "https://ebook.nowon.kr/home/list.php?dummy=1797894101&code=1110",
+      "source_url": "https://ebook.nowon.kr/home/list.php?dummy=1797894101&code=1110",
       "source_name": "노원구 소식지",
       "summary": "정기간행물 > 노원구소식지",
       "audience": "",
@@ -6545,7 +6598,7 @@
       "audience": "",
       "fee": "",
       "location": "",
-      "published_at": "2026-12-18",
+      "published_at": null,
       "first_come": false,
       "tags": []
     },
@@ -6970,7 +7023,7 @@
       "tags": []
     },
     {
-      "id": "ea6cda562252ff39",
+      "id": "866ef1c24d34328f",
       "title": "중랑구 소식지 구정소식지",
       "district": "중랑구",
       "district_id": "jungnang",
@@ -6982,8 +7035,8 @@
       "reservation_start": null,
       "reservation_end": null,
       "reservation_type": "",
-      "reservation_url": "https://ecatalog.jungnang.go.kr/home/list.php?dummy=1797722208&code=1110",
-      "source_url": "https://ecatalog.jungnang.go.kr/home/list.php?dummy=1797722208&code=1110",
+      "reservation_url": "https://ecatalog.jungnang.go.kr/home/list.php?dummy=1797894057&code=1110",
+      "source_url": "https://ecatalog.jungnang.go.kr/home/list.php?dummy=1797894057&code=1110",
       "source_name": "중랑구 소식지",
       "summary": "정기간행물 구정소식지",
       "audience": "",
